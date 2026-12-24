@@ -90,3 +90,6 @@ Ares работает с файлами проекта, выполняет ко�
 
 ### Ares Standalone Preview с кошельком
 [Предварительный выпуск](https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.4-wallet.1-preview) объединяет обычный локальный режим и отдельный удалённый текстовый кошелёк. Это проверенный установщик preview, но удалённая модель и расчёты с клиентами ещё не прошли сквозную проверку.
+
+### Оригинальный DeepSeek Harness + Ares Setup
+[Скачать мастер настройки](https://github.com/elggdropgg-collab/Ares/releases/tag/harness-setup-v0.1.0-alpha.2-stock). Это надстройка, а не изменённая версия Harness; она получает официальный установщик с [сайта DeepSeek](https://www.deepseek.com/en/harness/) при необходимости и добавляет навыки/настройки. Платный удалённый режим пока только текстовый preview, приём реальных платежей закрыт.
