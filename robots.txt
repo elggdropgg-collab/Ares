@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elggdropgg-collab.github.io/Ares/sitemap.xml
