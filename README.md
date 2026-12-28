@@ -22,7 +22,7 @@ Ares помогает работать с кодом и файлами на ко
 
 ## Навыки и DeepSeek Harness
 
-В архиве 15 публичных навыков. Для официального DeepSeek Harness используйте `Harness\AresHarnessSetup.exe` или [отдельный мастер](https://github.com/elggdropgg-collab/Ares/releases/tag/harness-setup-v0.1.0-alpha.2-stock).
+В архиве 15 публичных навыков. Для официального DeepSeek Harness 0.4.0-rc.1 (также 0.3.0-rc.5) скачайте актуальный [отдельный мастер alpha.4](https://github.com/elggdropgg-collab/Ares/releases/tag/harness-setup-v0.1.0-alpha.4-stock-040).
 
 Для синхронизации с доверенной установкой Codex на этом ПК прочитайте `README.txt`, закройте Ares и Harness и запустите `Sync.ps1` из корня распакованного архива через PowerShell. Скрипт сохраняет резервные копии, затем заменяет каталоги навыков и общие правила. Сторонние сервисы и инструменты устанавливаются отдельно. Не публикуйте папку после синхронизации.
 
@@ -127,6 +127,6 @@ Ares работает с файлами проекта, выполняет ко�
 [Предварительный выпуск](https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.4-wallet.1-preview) объединяет обычный локальный режим и отдельный удалённый текстовый кошелёк. Это проверенный установщик preview, но удалённая модель и расчёты с клиентами ещё не прошли сквозную проверку.
 
 ### Оригинальный DeepSeek Harness + Ares Setup
-[Скачать мастер настройки](https://github.com/elggdropgg-collab/Ares/releases/tag/harness-setup-v0.1.0-alpha.2-stock). Это надстройка, а не изменённая версия Harness; она получает официальный установщик с [сайта DeepSeek](https://www.deepseek.com/en/harness/) при необходимости и добавляет навыки/настройки. Платный удалённый режим пока только текстовый preview, приём реальных платежей закрыт.
+[Скачать мастер настройки](https://github.com/elggdropgg-collab/Ares/releases/tag/harness-setup-v0.1.0-alpha.4-stock-040). Это надстройка, а не изменённая версия Harness; она получает официальный установщик с [сайта DeepSeek](https://www.deepseek.com/en/harness/) при необходимости и добавляет навыки/настройки. Платный удалённый режим пока только текстовый preview, приём реальных платежей закрыт.
 
 </details>
