@@ -131,5 +131,31 @@
  try{off=localStorage.getItem('ares-motion')==='off'}catch{}
  movement.onclick=()=>{off=!off;setMotion(off);try{localStorage.setItem('ares-motion',off?'off':'on')}catch{}}
  media.addEventListener('change',()=>setMotion(off))
- setMotion(off);resize();apply()
+
+ const panel=document.querySelector('.customize'),tones=panel.querySelector('.tones'),sceneButton=document.getElementById('scene')
+ const choices={birds:'Стая',stars:'Орбиты',snow:'Листья'}
+ const titles=['Воздух','Шалфей','Песок','Сирень','Жемчуг']
+ function theme(){
+  for(const button of tones.children)button.setAttribute('aria-pressed',String(button.value===prefs.tone))
+  sceneButton.textContent=choices[prefs.scene]+'  ↻'
+  sceneButton.setAttribute('aria-label','Сменить фон. Сейчас — '+choices[prefs.scene])
+  apply()
+ }
+ function remember(){
+  try{localStorage.setItem('ares-look',JSON.stringify({tone:prefs.tone,scene:prefs.scene}))}catch{}
+  theme()
+ }
+ try{
+  const v=JSON.parse(localStorage.getItem('ares-look'))
+  if(v&&Object.hasOwn(themes,v.tone)&&Object.hasOwn(choices,v.scene))Object.assign(prefs,{tone:v.tone,scene:v.scene})
+ }catch{}
+ Object.keys(themes).forEach((key,i)=>{
+  const b=document.createElement('button')
+  b.type='button';b.value=key;b.title=titles[i];b.setAttribute('aria-label',titles[i])
+  b.style.setProperty('--swatch',themes[key][0])
+  b.onclick=()=>{prefs.tone=key;remember()}
+  tones.append(b)
+ })
+ sceneButton.onclick=()=>{const keys=Object.keys(choices);prefs.scene=keys[(keys.indexOf(prefs.scene)+1)%keys.length];remember()}
+ panel.hidden=false;setMotion(off);resize();theme()
  })()

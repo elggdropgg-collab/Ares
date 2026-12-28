@@ -60,3 +60,19 @@ a.primary:hover,button.primary:enabled:hover{background:#315571;transform:transl
 @media(max-width:720px){.hero{align-items:flex-start;min-height:0;padding-block:330px 54px}.hero-copy{max-width:100%}.silk{top:94px;width:100%;height:248px}.hero h1{font-size:clamp(30px,10.2vw,65px)}.hero .lead{margin:18px 0 25px;font-size:17px}.hero-actions{gap:15px}.section{padding-block:48px}.edition-list li,.edition-list li:hover{padding:24px 0 24px 36px}.edition-list li:before{top:26px;font-size:13px}.navigation{min-height:68px}.navigation nav{gap:8px;padding:0 12px;justify-content:space-between;width:100%}.navigation nav a{font-size:12px}.release-line{margin-bottom:14px}.section-intro{margin-bottom:28px}.package-option span{border-radius:20px}.route{padding-right:0}.product{margin-bottom:32px;padding:4px;border-radius:18px}.product img{border-radius:14px}}
 @media(max-width:400px){.hero-actions a{font-size:13px}.navigation nav a{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}#movement{font:inherit;background:#e2ebf2;border:0;border-radius:20px;padding:8px 14px;cursor:pointer;color:#274861}.adjust{font-size:14px;color:#254561}.pilot-controls .adjust{display:inline-block;margin-bottom:12px}.pilot-controls #estimate{margin-bottom:5px}
+main{background:linear-gradient(173deg,var(--sky,#bfd7e9) 0,var(--cloud,#e4eff6) 470px,var(--horizon,#f9f4ed) 710px,#f4f7f9 970px)}
+.hero h1 em,.release-line{color:var(--accent)}
+.hero .primary,.package-option input:checked+span{background:var(--accent)}
+.customize,.tones{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.customize{margin-top:24px;font-size:13px}
+.tones,.customize #movement,.customize #scene{border:0;border-radius:30px;background:#ffffff8c;box-shadow:inset 0 1px 2px #fff,0 4px 16px #2c48630c;color:#253f53;min-height:40px}
+.tones{gap:0;padding:3px 6px}
+.tones button{display:grid;place-items:center;width:32px;height:34px;background:none;border:0;padding:0;cursor:pointer;border-radius:50%}
+.tones button:after{content:"";width:20px;height:20px;border-radius:100%;background:var(--swatch);box-shadow:inset 0 1px 2px #0001;transition:transform .2s}
+.tones button[aria-pressed=true]:after{outline:1.5px solid var(--accent);outline-offset:2px}
+.tones button:hover:after{transform:scale(1.09)}
+.customize #scene,.customize #movement{padding:10px 15px;cursor:pointer;font:inherit}
+.customize #scene{min-width:94px;order:1}
+.customize #movement{order:2}
+.customize #scene:hover,.customize #movement:hover{background:#fff}
+@media(max-width:720px){.hero .lead{max-width:100%}.customize{margin-top:16px}.tones button{width:30px}.customize #movement{font-size:12px}.hero{padding-bottom:32px}}

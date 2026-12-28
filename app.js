@@ -18,6 +18,8 @@ function update(){
  copyStatus.textContent='';
  const preview=document.querySelector('#estimate');preview.textContent='Выбери сумму для расчёта.';
  const chosen=selectedPilotPackage(),pkg=chosen||PILOT_PACKAGES.usd1,balance=pkg.packageNano,label=packageDollars(pkg);
+ document.querySelector('#pilotHeadlineUsd').textContent=chosen?label:'от $1';
+ document.querySelector('#pilotHeadlineRub').textContent=chosen?'≈ '+packageRubles(pkg):'≈ 82,33–823,32 ₽';
  balanceIntro.textContent=chosen?'Для примера выбран пакет '+label+'.':'Для примера взят баланс $1.';
  balanceLabel.textContent='Пример остатка из '+label;
  const a=valid(input),b=valid(output);

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Три сборки для Windows: Ares Remote Client для чата с сервером, Ares Standalone и дополнение к DeepSeek Harness. Подключение и калькулятор токенов.">
+  <meta name="description" content="Три сборки для Windows: Ares Remote Client для чата с сервером, Ares Studio и дополнение к DeepSeek Harness. Подключение и калькулятор токенов.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://elggdropgg-collab.github.io/Ares/">
   <meta property="og:type" content="website">
@@ -14,7 +14,7 @@
   <meta name="theme-color" content="#e9f1f7">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; font-src 'self'">
-  <title>Ares для Windows | Чат с моделью на личном сервере</title>
+  <title>Ares Studio для Windows — локальный ИИ и удалённый чат</title>
   <link rel="icon" type="image/svg+xml" href="assets/ares-mark.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="motion.css">
@@ -42,17 +42,18 @@
       <div class="hero-copy">
         <div class="release-line">Ares для Windows</div>
         <h1>Локальный ИИ.<br><em>Удалённый чат.</em></h1>
-        <p class="lead">Работай с кодом и файлами на своём ПК или подключись к модели на личном сервере.</p>
+        <p class="lead">Попроси Ares проверить код, разобраться в проекте или исправить ошибку. Для чата с личным сервером модель на ПК не нужна.</p>
         <div class="hero-actions">
           <a class="primary" href="#downloads">Выбрать сборку
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg>
           </a>
-          <a class="quiet-link hero-download" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-glass.1/Ares-Studio-0.1.0-alpha.5-glass.1-win-x64.zip">
+          <a class="quiet-link hero-download" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-glass.2/Ares-Studio-0.1.0-alpha.5-glass.2-win-x64.zip">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
             Скачать Ares Studio
           </a>
         </div>
-        <p class="release-detail">Ares Studio · Windows x64 · ZIP, 465,8&nbsp;МБ, без цифровой подписи. <a href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-glass.1">Контрольная сумма <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></p>
+        <p class="release-detail">Ares Studio · Windows x64 · ZIP, 465,8&nbsp;МБ, без цифровой подписи. <a href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-glass.2">Контрольная сумма <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></p>
+        <div class="customize" hidden><div class="tones" role="group" aria-label="Цвет страницы"></div><button id="movement" type="button" hidden>Остановить движение</button><button id="scene" type="button">Стая</button></div>
       </div>
       
     </section>
@@ -61,16 +62,17 @@
         <h2 id="scope-title">Сборки для Windows</h2>
         <p>Три предварительные сборки. Выбери одну под свою задачу.</p>
       </div>
-      <figure class="product"><img src="assets/ares-studio.png" width="1160" height="760" alt="Новый чат Ares Studio с проектами, историей и разметкой снимков"></figure><ul class="edition-list">
+      <figure class="product"><img loading="lazy" decoding="async" src="assets/ares-studio.png" width="1160" height="760" alt="Новый чат Ares Studio с проектами, историей и разметкой снимков"></figure>
+      <ul class="edition-list">
         <li>
           <div class="edition-name"><span>Чат с сервером</span><h3>Ares Remote Client</h3></div>
           <p>Текстовый чат с историей и отменой запроса. Для подключения нужны адрес шлюза и ключ от владельца.</p>
           <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.4-client.6" aria-label="Релиз Ares Remote Client на GitHub">Релиз .6 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
         </li>
         <li>
-          <div class="edition-name"><span>Локальный агент</span><h3>Ares Standalone</h3></div>
-          <p>Чат с локальной моделью, проекты и разметка снимков. В комплекте мастер Harness и синхронизация навыков с Codex.</p>
-          <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-glass.1" aria-label="Релиз Ares Standalone Studio Preview на GitHub">Studio Preview <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
+          <div class="edition-name"><span>Локальный агент</span><h3>Ares Studio</h3></div>
+          <p>Чат с локальной моделью, проекты и разметка снимков. В настройках можно выбрать фон, палитру и скорость движения. В комплекте мастер Harness и синхронизация навыков с Codex.</p>
+          <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-glass.2" aria-label="Релиз Ares Studio Preview на GitHub">Glass.2 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
         </li>
         <li>
           <div class="edition-name"><span>Для DeepSeek Harness</span><h3>Ares Harness Setup</h3></div>
@@ -82,7 +84,7 @@
     <section class="page-width section" id="connection" aria-labelledby="connection-title">
       <div class="section-intro">
         <h2 id="connection-title">Как подключиться</h2>
-        <p>Попроси у владельца адрес шлюза и личный ключ. Не отправляй ключ в чат: для него в клиенте есть отдельное окно.</p>
+        <p>Для удалённого чата понадобятся адрес шлюза и личный ключ от владельца. Вводи ключ только в отдельном окне клиента.</p>
       </div>
       <div class="routes">
         <article class="route">
@@ -105,8 +107,8 @@
       </div>
       <div class="pilot-surface">
         <div class="pilot-quote">
-          <div class="pilot-tag"><span class="release-dot" aria-hidden="true"></span><span id="pilotAvailability">Ожидает запуска</span></div>
-          <div class="pilot-price"><strong id="pilotHeadlineUsd">от $1</strong><span>разовое пополнение</span></div>
+          <div class="pilot-tag"><span class="release-dot" aria-hidden="true"></span><span id="pilotAvailability">Приём заявок закрыт</span></div>
+          <div class="pilot-price"><strong id="pilotHeadlineUsd">от $1</strong><span>пример баланса</span></div>
           <p class="pilot-ruble" id="pilotHeadlineRub">≈ 82,33–823,32 ₽</p>
           <p class="pilot-rate-note">Рублёвые суммы приведены для ориентира. Курс на 24.12.2026: 82,3316 ₽ за $1. <a href="https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&amp;UniDbQuery.To=24.12.2026">Банк России <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>. Точную сумму сообщает владелец.</p>
                     <ul class="pilot-benefits"><li>Без подписки и автопополнения</li><li>Цена зависит от числа токенов</li><li>Остаток не сгорает</li></ul>
@@ -130,13 +132,13 @@
             <p id="estimate" aria-live="polite"></p><a class="adjust" href="#tokens">Изменить объём запроса ↓</a>
           </form>
           
-          <p id="pilotStatus" class="pilot-status" role="status">Это резервный сайт. Здесь доступны скачивание и калькулятор. Приём заявок и платежей закрыт.</p>
-          <p class="pilot-caution">Заявка не списывает деньги. Не переводи их, пока владелец не подтвердит именно твою заявку и сумму.</p>
+          <p id="pilotStatus" class="pilot-status" role="status">Это пример расчёта. Приём заявок и платежей закрыт.</p>
+          <p class="pilot-caution">Калькулятор работает в браузере и не обращается к твоему кошельку.</p>
         </div>
       </div>      <div class="pilot-process" aria-label="Как работает пилот">
-        <div><span class="step-number">1</span><div><h3>Заявка</h3><p>После запуска пилота потребуется приглашение владельца.</p></div></div>
-        <div><span class="step-number">2</span><div><h3>Подтверждение</h3><p>Владелец сверит сумму и подтвердит заявку. Статус можно проверить на сайте.</p></div></div>
-        <div><span class="step-number">3</span><div><h3>Активация</h3><p>Когда код будет готов, получи его в статусе заявки. Введи 16 цифр в окне активации Ares Client .6, не в чате.</p></div></div>
+        <div><span class="step-number">1</span><div><h3>Заявка</h3><p>Для участия понадобится приглашение владельца.</p></div></div>
+        <div><span class="step-number">2</span><div><h3>Подтверждение</h3><p>Пока тест закрыт, здесь можно только оценить расход.</p></div></div>
+        <div><span class="step-number">3</span><div><h3>Активация</h3><p>Если код уже выдан, введи его в окне активации Ares Client .6.</p></div></div>
       </div>
     </section>
     <section class="page-width section tokens-section" id="tokens" aria-labelledby="tokens-title">
@@ -175,11 +177,13 @@
     <section class="page-width section faq-section" id="faq" aria-labelledby="faq-title">
       <div class="section-intro"><h2 id="faq-title">Частые вопросы</h2></div>
       <div class="faq-list">
-        <details><summary>Как попасть в закрытый тест?</summary><p>Когда приём заявок открыт, попроси приглашение у владельца. На резервном сайте заявки не принимаются. Само приглашение ещё не даёт доступа к модели.</p></details>
+        <details><summary>Как запустить Ares Studio?</summary><p>Распакуй ZIP в новую папку. Открой Desktop и запусти Ares Standalone.exe. Для работы с файлами нужна локальная модель через Basalt. Настроить фон и движение можно в разделе «Настройки → Общие».</p></details>
+        <details><summary>Как перенести навыки из Codex?</summary><p>Закрой Ares и Harness. Прочитай README.txt и запусти Sync.ps1 из папки сборки через PowerShell. Скрипт создаст резервные копии, затем заменит навыки и общие правила локальными копиями из Codex. После синхронизации не публикуй папку с личными данными.</p></details>
+        <details><summary>Как попасть в закрытый тест?</summary><p>Когда приём заявок открыт, попроси приглашение у владельца. Само приглашение ещё не даёт доступа к модели.</p></details>
         <details><summary>Сгорает ли баланс через месяц?</summary><p>Нет. По условиям теста остаток хранится, пока ты его не израсходуешь. Срок действия есть только у приглашения, заявки и кода активации.</p></details>
         <details><summary>Где смотреть свой баланс?</summary><p>После активации баланс смотри в Ares Client .6. Эта версия поддерживает все три пакета. Калькулятор на сайте не связан с твоим счётом.</p></details>
-        <details><summary>Можно оплатить прямо на сайте?</summary><p>Нет. На резервном сайте заявки и оплата недоступны. Не отправляй данные карты и не переводи деньги без подтверждения владельца.</p></details>
-        <details><summary>Где вводить 16-значный код?</summary><p>В окне активации Ares Client .6. Чтобы получить код, открой статус подтверждённой заявки и нажми «Получить код активации». Не отправляй код в чат.</p></details>
+        <details><summary>Можно оплатить прямо на сайте?</summary><p>Нет. Сайт не принимает заявки и платежи. Не отправляй данные карты и не переводи деньги без подтверждения владельца.</p></details>
+        <details><summary>Где вводить 16-значный код?</summary><p>В окне активации Ares Client .6. На этой странице коды не выдаются. Не отправляй код в чат.</p></details>
         <details><summary>Нужен ли мощный компьютер?</summary><p>Нет. Модель работает на сервере. Для текстового чата не нужно скачивать её на компьютер или покупать видеокарту.</p></details>
         <details><summary>Может ли клиент управлять моим ПК?</summary><p>Нет. Модель в Ares Remote Client работает с текстом и не может открывать твои файлы, запускать программы или команды.</p></details>
         <details><summary>Что будет, если пропадёт связь?</summary><p>Черновик останется в клиенте. Если сервер не подтвердил запрос, Ares не отправит его повторно сам.</p></details>
@@ -188,8 +192,8 @@
   </main>
   <footer class="page-width footer">
     <div class="brand footer-brand"><img src="assets/ares-mark.svg" alt="" width="24" height="24">Ares</div>
-    <div class="footer-links"><button id="movement" type="button" hidden>Остановить движение</button><a href="https://github.com/elggdropgg-collab/Ares">Проект на GitHub</a><a href="https://github.com/elggdropgg-collab/Ares/blob/v0.1.0-alpha.4-client.3/REMOTE.md">Инструкция</a><a href="https://github.com/elggdropgg-collab/Ares/releases">Версии</a></div>
-    <p>Резервный сайт Ares. Приём заявок закрыт.</p>
+    <div class="footer-links"><a href="https://github.com/elggdropgg-collab/Ares">Проект на GitHub</a><a href="https://github.com/elggdropgg-collab/Ares/blob/v0.1.0-alpha.4-client.3/REMOTE.md">Инструкция</a><a href="https://github.com/elggdropgg-collab/Ares/releases">Версии</a></div>
+    <p>Ares для Windows · Предварительная версия</p>
   </footer>
 </body>
 </html>
