@@ -42,17 +42,17 @@
       <div class="hero-copy">
         <div class="release-line">Локальный ИИ</div>
         <h1>Ares Studio<br><em>для Windows</em></h1>
-        <p class="lead">Открой проект, выбери модель в Basalt и покажи ей окно программы. Ares проверит, что изменилось после каждого действия.</p>
+        <p class="lead">Открой проект, выбери модель в Basalt и покажи ей окно программы. После действия Ares сверит результат с тем, что ты ожидаешь увидеть в окне.</p>
         <div class="hero-actions">
           <a class="quiet-link" href="#downloads">Выбрать сборку
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg>
           </a>
-          <a class="primary hero-download" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-night.1/Ares-Studio-0.1.0-alpha.5-night.1-win-x64-setup.exe">
+          <a class="primary hero-download" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-night.2/Ares-Studio-0.1.0-alpha.5-night.2-win-x64-setup.exe">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
             Скачать Ares Studio
           </a>
         </div>
-        <p class="release-detail">Ares Studio · Windows x64 · EXE и ZIP, без цифровой подписи. <a href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-night.1">Контрольная сумма <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></p>
+        <p class="release-detail">Ares Studio · Windows x64 · EXE и ZIP, без цифровой подписи. <a href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-night.2">Контрольная сумма <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></p>
         <div class="customize" hidden><div class="tones" role="group" aria-label="Цвет страницы"></div><button id="movement" type="button" hidden>Остановить движение</button><button id="scene" type="button">Стая</button></div>
       </div>
       
@@ -67,7 +67,7 @@
         <li>
           <div class="edition-name"><span>Локальный агент</span><h3>Ares Studio</h3></div>
           <p>Покажи модели кнопки выбранного окна Windows или отметь стрелкой место на снимке. В полном режиме можно подтвердить до шести действий в одном окне. Фон, цвета и движение можно настроить.</p>
-          <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-night.1" aria-label="Релиз Ares Studio Preview на GitHub">Night 1 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
+          <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-night.2" aria-label="Релиз Ares Studio Preview на GitHub">Night 2 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
         </li>
         <li>
           <div class="edition-name"><span>Для DeepSeek Harness</span><h3>Ares Harness Setup</h3></div>
@@ -177,7 +177,7 @@
     <section class="page-width section faq-section" id="faq" aria-labelledby="faq-title">
       <div class="section-intro"><h2 id="faq-title">Частые вопросы</h2></div>
       <div class="faq-list">
-        <details><summary>Как запустить Ares Studio?</summary><p>Запусти установщик или распакуй ZIP в новую папку и открой Desktop → Ares Standalone.exe. Для работы с файлами нужна локальная модель через Basalt. Настроить фон и движение можно в разделе «Настройки → Общие».</p></details>
+        <details><summary>Как запустить Ares Studio?</summary><p>Запусти установщик или распакуй ZIP в новую папку и открой Desktop → Ares Standalone.exe. Подключи локальную модель в разделе «Модели» и нажми «Загрузить и проверить». В «Файлах проекта» выбери файл, чтобы вставить его путь в сообщение. Настроить фон и движение можно в разделе «Настройки → Общие».</p></details>
         <details><summary>Как перенести навыки из Codex?</summary><p>Закрой Ares и Harness. Прочитай README.txt и запусти Sync.ps1 из папки сборки через PowerShell. Скрипт создаст резервные копии, затем заменит навыки и общие правила локальными копиями из Codex. После синхронизации не публикуй папку с личными данными.</p></details>
         <details><summary>Как попасть в закрытый тест?</summary><p>Когда приём заявок открыт, попроси приглашение у владельца. Само приглашение ещё не даёт доступа к модели.</p></details>
         <details><summary>Сгорает ли баланс через месяц?</summary><p>Нет. По условиям теста остаток хранится, пока ты его не израсходуешь. Срок действия есть только у приглашения, заявки и кода активации.</p></details>
