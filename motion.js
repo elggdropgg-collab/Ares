@@ -5,13 +5,14 @@
  host.replaceChildren(canvas)
  const media=matchMedia('(prefers-reduced-motion: reduce)')
  const themes={
+  night:['#22252a','#1d1e22','#211e1d','#edc99c'],
   air:['#c0d8ec','#f5f8fa','#f6e8d9','#284e70'],
   sage:['#acc9c0','#f0f5e9','#e7dfc7','#275648'],
   sand:['#e3c2a8','#fff5e7','#f7e6cc','#804832'],
   lilac:['#c4c0d9','#f4f1fa','#f5dcd5','#59486c'],
   pearl:['#c2c9cf','#f7f8fa','#e2e4e6','#3c4958']
  }
- let prefs={scene:'birds',tone:'air',speed:55,amount:65,photo:''}
+ let prefs={scene:'birds',tone:'night',speed:55,amount:65,photo:''}
  let width,height,frame=0,last=0,time=0,visible=true,bg=null,token=0
  const {sin,cos,PI}=Math
  let seed=127
@@ -114,7 +115,7 @@
  function apply(){
   const [a,b,c,ink]=themes[prefs.tone]
   for(const [key,val] of Object.entries({sky:a,cloud:b,horizon:c,accent:ink}))document.body.style.setProperty('--'+key,val)
-  document.body.dataset.wall=prefs.scene;run()
+  document.body.dataset.tone=prefs.tone;document.body.dataset.wall=prefs.scene;run()
  }
  new ResizeObserver(resize).observe(host)
  new IntersectionObserver(([e])=>{visible=e.isIntersecting;run()}).observe(host)
@@ -134,7 +135,7 @@
 
  const panel=document.querySelector('.customize'),tones=panel.querySelector('.tones'),sceneButton=document.getElementById('scene')
  const choices={birds:'Стая',stars:'Орбиты',snow:'Листья'}
- const titles=['Воздух','Шалфей','Песок','Сирень','Жемчуг']
+ const titles=['Сумерки','Воздух','Шалфей','Песок','Сирень','Жемчуг']
  function theme(){
   for(const button of tones.children)button.setAttribute('aria-pressed',String(button.value===prefs.tone))
   sceneButton.textContent=choices[prefs.scene]+'  ↻'

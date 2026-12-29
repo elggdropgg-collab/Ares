@@ -33,7 +33,7 @@ a.primary:hover,button.primary:enabled:hover{background:#315571;transform:transl
 .edition-list li{position:relative;padding:34px 0 34px 64px;border-top:1px solid var(--rule);transition:padding .25s ease}
 .edition-list li:before{counter-increment:build;content:'0' counter(build);position:absolute;left:0;top:36px;font-size:16px;color:#486980;font-variant-numeric:tabular-nums}
 .edition-list li:hover{padding-left:75px}
-.edition-name span,.pilot-tag,.pilot-quote .pilot-ruble,.network-art{display:block;width:clamp(124px,12vw,165px);height:auto;margin:0 0 18px}
+.edition-name span,.pilot-tag,.pilot-quote .pilot-ruble{color:var(--muted)}.network-art{display:block;width:clamp(124px,12vw,165px);height:auto;margin:0 0 18px}
 @media(prefers-reduced-motion:no-preference){.route:is(:hover,:focus-within) .relay{animation:relay 1.8s linear infinite}@keyframes relay{to{stroke-dashoffset:-24}}}
 .edition-list h3,.route h3,.pilot-controls h3{letter-spacing:-.035em;font-weight:540;font-size:26px}
 .route{padding:10px 24px 12px 0}
@@ -77,3 +77,24 @@ main{background:linear-gradient(173deg,var(--sky,#bfd7e9) 0,var(--cloud,#e4eff6)
 .customize #movement{order:2}
 .customize #scene:hover,.customize #movement:hover{background:#fff}
 @media(max-width:720px){.hero .lead{max-width:100%}.customize{margin-top:16px}.tones button{width:30px}.customize #movement{font-size:12px}.hero{padding-bottom:32px}}
+body[data-tone=night]{--bg:#18191c;--ink:#f6f1e9;--muted:#c0c1c6;--field:#282a30;--metal:#e4c49e;--rule:#ffffff24;--bright-rule:#ffffff38;--focus:#edc99c;color:var(--ink);background:var(--bg);color-scheme:dark}
+body[data-tone=night] main{background:radial-gradient(ellipse 52% 540px at 78% 6%,#36363b,transparent),linear-gradient(165deg,#191a1d,#202024 480px,#18191c 980px)}
+body[data-tone=night] :is(header,footer,section,article,.calculator,.calc-form,.results,.pilot-surface,.pilot-controls,.pilot-quote,details){color:var(--ink);background-color:transparent;border-color:var(--rule)}
+body[data-tone=night] :is(h1,h2,h3,h4,b,strong,summary,label,.brand,.navigation nav a,.quiet-link,.edition-link,.quiet-button,output,dt,dd){color:var(--ink)}
+body[data-tone=night] :is(p,.lead,.release-detail,.release-line,.edition-name span,.notice-line,small,.field-help,footer a){color:var(--muted)}
+body[data-tone=night] :is(.hero h1 em,a:hover,.release-line,.edition-link,.release-detail a,p a){color:#e6c6a2}
+body[data-tone=night] .brand img{filter:brightness(0) invert(92%)}
+body[data-tone=night] :is(.navigation nav,.customize button:not([value]),.tones,input,select,.pilot-button,.quiet-button){background:#ffffff0b;box-shadow:inset 0 1px #ffffff18;color:var(--ink);border-color:#ffffff20}
+body[data-tone=night] .primary{background:#e8caa6;color:#201c18;box-shadow:0 6px 26px #0002}
+body[data-tone=night] .network-art{filter:sepia(.7) brightness(1.35)}
+body[data-tone=night] .product img{border-radius:26px;box-shadow:0 24px 64px #0004}
+.hero-actions .hero-download{order:-1}
+body[data-tone=night] .tones button[aria-pressed=true]{outline:1px solid #edc99c}
+body[data-tone=night] option{background:#24252b}
+
+body[data-tone=night] .customize :is(#movement,#scene){background:#ffffff10;color:#eee9e2;border:none;box-shadow:none}
+
+body[data-tone=night] :is(#pilotFields,.tokens-section) input{background:#292c32;color:#f6f1e9;border-color:#ffffff30}
+body[data-tone=night] :is(#pilotStatus,#pilotSelection,.pilot-quote .pilot-ruble,.pilot-tag,.edition-name span,.calculator label,.notice-line a,.results span,.pilot-price strong,.faq-section summary,.footer-links a){color:#dfdcd7}
+body[data-tone=night] #pilotStatus.error{color:#ffb7a3}
+body[data-tone=night] .pilot-button[aria-pressed=true]{color:#241f19;background:#e6c6a2}
