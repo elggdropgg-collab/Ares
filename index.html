@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Три сборки для Windows: Ares Remote Client для чата с сервером, Ares Studio и дополнение к DeepSeek Harness. Подключение и калькулятор токенов.">
+  <meta name="description" content="Ares Studio RTS 3 для Windows. Локальный агент работает с файлами, проверяет исправления и продолжает задачи в том же чате. Установщик и ZIP.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://elggdropgg-collab.github.io/Ares/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://elggdropgg-collab.github.io/Ares/">
   <meta property="og:title" content="Ares Studio — локальный ИИ для Windows">
-  <meta property="og:description" content="Локальный ИИ: локальный агент, удалённый текстовый чат и дополнение к DeepSeek Harness.">
-  <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#e9f1f7">
+  <meta property="og:description" content="Ares Studio RTS 3. Открой проект, подключи модель через Basalt и следи за результатом в журнале действий.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#18191c">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; font-src 'self'">
   <title>Ares Studio для Windows — локальный ИИ</title>
@@ -23,7 +23,7 @@
 
   <script defer src="motion.js"></script>
 </head>
-<body>
+<body data-tone="night">
   <a class="skip" href="#main">К содержанию</a>
   <header class="masthead">
     <div class="page-width navigation">
@@ -40,19 +40,19 @@
   <main id="main" tabindex="-1"><div class="silk" aria-hidden="true"></div>
     <section class="hero page-width" id="top">
       <div class="hero-copy">
-        <div class="release-line">Локальный ИИ</div>
+        <div class="release-line">Локальный агент · RTS 3</div>
         <h1>Ares Studio<br><em>для Windows</em></h1>
-        <p class="lead">Открой проект, выбери модель в Basalt и покажи ей окно программы. После действия Ares сверит результат с тем, что ты ожидаешь увидеть в окне.</p>
+        <p class="lead">Открой папку с проектом и дай задачу модели в Basalt. Под ответом увидишь, что Ares изменил, какие проверки прошли и где нужна твоя помощь.</p>
         <div class="hero-actions">
-          <a class="quiet-link" href="#downloads">Выбрать сборку
+          <a class="quiet-link" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-rts.3/Ares-Studio-0.1.0-alpha.5-rts.3-win-x64.zip">Скачать ZIP
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5"/></svg>
           </a>
-          <a class="primary hero-download" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-night.2/Ares-Studio-0.1.0-alpha.5-night.2-win-x64-setup.exe">
+          <a class="primary hero-download" href="https://github.com/elggdropgg-collab/Ares/releases/download/v0.1.0-alpha.5-rts.3/Ares-Studio-0.1.0-alpha.5-rts.3-win-x64-setup.exe">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
             Скачать Ares Studio
           </a>
         </div>
-        <p class="release-detail">Ares Studio · Windows x64 · EXE и ZIP, без цифровой подписи. <a href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-night.2">Контрольная сумма <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></p>
+        <p class="release-detail">Windows x64 · Предварительная сборка без подписи. <a href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-rts.3">SHA-256 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a></p>
         <div class="customize" hidden><div class="tones" role="group" aria-label="Цвет страницы"></div><button id="movement" type="button" hidden>Остановить движение</button><button id="scene" type="button">Стая</button></div>
       </div>
       
@@ -62,12 +62,12 @@
         <h2 id="scope-title">Сборки для Windows</h2>
         <p>Три предварительные сборки. Выбери одну под свою задачу.</p>
       </div>
-      <figure class="product"><img loading="lazy" decoding="async" src="assets/ares-studio.png" width="1160" height="760" alt="Новый чат Ares Studio с проектами, историей и разметкой снимков"></figure>
+      <figure class="product"><img loading="lazy" decoding="async" src="assets/ares-studio.png" width="1160" height="760" alt="Новый чат Ares Studio RTS 3, выбор проекта, модели и инструментов"></figure>
       <ul class="edition-list">
         <li>
           <div class="edition-name"><span>Локальный агент</span><h3>Ares Studio</h3></div>
-          <p>Покажи модели кнопки выбранного окна Windows или отметь стрелкой место на снимке. В полном режиме можно подтвердить до шести действий в одном окне. Фон, цвета и движение можно настроить.</p>
-          <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-night.2" aria-label="Релиз Ares Studio Preview на GitHub">Night 2 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
+          <p>Работай с файлами, проверь функцию на Python или собери сцену Blender. Диктовка GigaAM сохраняет текст в черновике. Для проверки Python и сборки сцен нужны отдельные локальные инструменты.</p>
+          <a class="edition-link" href="https://github.com/elggdropgg-collab/Ares/releases/tag/v0.1.0-alpha.5-rts.3" aria-label="Ares Studio RTS 3 на GitHub">RTS 3 <svg class="out-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5l9-9m-7 0h7v7"/></svg></a>
         </li>
         <li>
           <div class="edition-name"><span>Для DeepSeek Harness</span><h3>Ares Harness Setup</h3></div>
@@ -178,6 +178,7 @@
       <div class="section-intro"><h2 id="faq-title">Частые вопросы</h2></div>
       <div class="faq-list">
         <details><summary>Как запустить Ares Studio?</summary><p>Запусти установщик или распакуй ZIP в новую папку и открой Desktop → Ares Standalone.exe. Подключи локальную модель в разделе «Модели» и нажми «Загрузить и проверить». В «Файлах проекта» выбери файл, чтобы вставить его путь в сообщение. Настроить фон и движение можно в разделе «Настройки → Общие».</p></details>
+        <details><summary>Как продолжить задачу после перезапуска?</summary><p>Открой тот же чат и напиши «Продолжай». Ares сверит ранее сохранённые файлы. Если запись не подтверждена, сначала проверь файл. Чтобы собрать цель из переписки без запуска, введи /goal.</p></details>
         <details><summary>Как перенести навыки из Codex?</summary><p>Закрой Ares и Harness. Прочитай README.txt и запусти Sync.ps1 из папки сборки через PowerShell. Скрипт создаст резервные копии, затем заменит навыки и общие правила локальными копиями из Codex. После синхронизации не публикуй папку с личными данными.</p></details>
         <details><summary>Как попасть в закрытый тест?</summary><p>Когда приём заявок открыт, попроси приглашение у владельца. Само приглашение ещё не даёт доступа к модели.</p></details>
         <details><summary>Сгорает ли баланс через месяц?</summary><p>Нет. По условиям теста остаток хранится, пока ты его не израсходуешь. Срок действия есть только у приглашения, заявки и кода активации.</p></details>
